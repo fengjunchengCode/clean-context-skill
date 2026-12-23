@@ -1,0 +1,12 @@
+{
+  "name": "clean-context-skill",
+  "description": "干净的上下文：判断该不该换新会话，并写好不跑偏的交接",
+  "owner": { "name": "fengjunchengCode" },
+  "plugins": [
+    {
+      "name": "clean-context",
+      "source": "./",
+      "description": "判断该不该换新会话，并写好不跑偏的交接。Know when to start a fresh session, and hand off with the user's own words."
+    }
+  ]
+}

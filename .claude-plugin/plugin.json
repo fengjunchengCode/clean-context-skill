@@ -1,0 +1,8 @@
+{
+  "name": "clean-context",
+  "version": "1.0.0",
+  "description": "判断该不该换新会话，并写好不跑偏的交接。Know when to start a fresh session, and hand off with the user's own words.",
+  "author": { "name": "fengjunchengCode" },
+  "repository": "https://github.com/fengjunchengCode/clean-context-skill",
+  "license": "MIT"
+}
